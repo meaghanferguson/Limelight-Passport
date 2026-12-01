@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Limelight Passport</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Arial,sans-serif;color:#1d2b36;background:#f4f7f9;line-height:1.5}
+  .hero{background:#78be20;color:#1d2b36;padding:56px 48px}
+  .hero h1{font-size:44px;letter-spacing:.5px}
+  .hero p{font-size:20px;max-width:720px;margin-top:12px}
+  .btn{display:inline-block;margin-top:24px;background:#1d2b36;color:#fff;font-weight:700;padding:12px 28px;border-radius:0;text-decoration:none}
+  section{padding:40px 48px;max-width:1100px;margin:auto}
+  h2{font-size:28px;color:#2d4a0f;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .card{background:#fff;border-radius:0;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  .card .n{width:36px;height:36px;border-radius:0;background:#78be20;color:#1d2b36;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+  .card h3{font-size:17px;margin-bottom:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  form label{display:block;font-weight:600;margin:12px 0 4px;font-size:14px}
+  form input,form select,form textarea{width:100%;padding:10px;border:1px solid #c5d0d8;border-radius:0;font:inherit}
+  form button{margin-top:16px;background:#2d4a0f;color:#fff;border:0;padding:12px 28px;border-radius:0;font-weight:700;font-size:15px}
+  .stamps{display:flex;gap:14px;flex-wrap:wrap}
+  .stamp{width:96px;height:96px;border:3px dashed #78be20;border-radius:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#4a8a0a;text-align:center;background:#fff}
+  .stamp.locked{border-color:#c5d0d8;color:#9aa8b2}
+  details{background:#fff;border-radius:0;padding:14px 18px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+  summary{font-weight:600;cursor:pointer}
+  .note{font-size:13px;color:#5c6b77;margin-top:8px}
+  footer{background:#1d2b36;color:#e3efd2;text-align:center;padding:22px;font-size:14px}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Limelight Passport</h1>
+  <p>Heading to another city? Let us know and we'll put you in touch with someone local. Totally optional.</p>
+  <a class="btn" href="#nominate">Let us know where you're going</a>
+</div>
+
+<section>
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><div class="n">1</div><h3>Tell us your trip</h3><p>Where you're going and when. Add what you'd like, if anything.</p></div>
+    <div class="card"><div class="n">2</div><h3>We find someone</h3><p>We pair you with a local Rep who's around.</p></div>
+    <div class="card"><div class="n">3</div><h3>You both get an intro</h3><p>Then sort out a time that suits, or don't.</p></div>
+    <div class="card"><div class="n">4</div><h3>Get a stamp</h3><p>A small keepsake for each office you visit.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Why bother</h2>
+  <p style="max-width:800px;margin-bottom:18px;font-size:17px">A lot of us move around, and we're part of a big network with similar challenges and opportunities. It's just nice to know someone when you land somewhere new.</p>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card"><h3>Chat about work</h3><p>Compare notes with someone who does something similar.</p></div>
+    <div class="card"><h3>Hear what's being built</h3><p>Get a local's take on what's going on in the city.</p></div>
+    <div class="card"><h3>Get to know a place</h3><p>Meet someone new and get tips on where to go.</p></div>
+  </div>
+</section>
+
+<section id="nominate">
+  <h2>Let us know where you're going</h2>
+  <div class="card">
+    <form onsubmit="alert('MVP preview: this form will connect to a SharePoint list and Power Automate flow.');return false;">
+      <label>Your name</label><input type="text" placeholder="Full name">
+      <label>Where are you headed?</label>
+      <select><option>Select an office…</option><option>[Office 1]</option><option>[Office 2]</option><option>[Office 3]</option></select>
+      <label>When?</label><input type="text" placeholder="e.g. 10–14 March">
+      <label>What are you up for?</label>
+      <select><option>Chat about work</option><option>Hear what's being built</option><option>Get to know the city</option><option>Coffee or lunch</option><option>Office visit</option><option>Just a hello</option></select>
+      <label>Anything else? (optional)</label><textarea rows="3" placeholder="Interests, discipline, anything we should know"></textarea>
+      <button type="submit">Send</button>
+      <p class="note">Only your matched Rep sees your trip details.</p>
+    </form>
+  </div>
+</section>
+
+<section>
+  <h2>Your passport</h2>
+  <div class="stamps">
+    <div class="stamp">First visit</div>
+    <div class="stamp">Met someone new</div>
+    <div class="stamp locked">3 offices</div>
+    <div class="stamp locked">5 offices</div>
+  </div>
+  <p class="note">Stamps are added after a visit. Early designs, still to be finalised.</p>
+</section>
+
+<section>
+  <h2>Be a Rep</h2>
+  <div class="card">
+    <p>If you like meeting people and showing them around your city, we'd love your help. It's an hour or two a month, hosts rotate, and you can set your own limit.</p>
+    <a class="btn" href="#">Put your hand up</a>
+  </div>
+</section>
+
+<section>
+  <h2>FAQs</h2>
+  <details><summary>Do I have to do this?</summary><p>No. It's optional for travellers and Reps.</p></details>
+  <details><summary>Who sees my travel plans?</summary><p>Just you and your Rep.</p></details>
+  <details><summary>What if there's no Rep in my office?</summary><p>We'll check with the office lead and find someone nearby.</p></details>
+  <details><summary>Does it work for personal trips?</summary><p>Yes. A coffee and a chat is plenty.</p></details>
+</section>
+
+<footer>Limelight Passport · Questions? Contact [program owner]</footer>
+</body>
+</html>
